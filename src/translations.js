@@ -16,7 +16,7 @@ export const TRANSLATIONS = {
       title: 'Bilgisayar Mühendisi | Siber Güvenlik & Red Team',
       cvBtn: 'CV (PDF)',
       cvUrl: '/documents/egemen_der_cv_tr.pdf',
-      intro: 'İskenderun Teknik Üniversitesi Bilgisayar Mühendisliği mezunuyum. Son olarak Nesil Teknoloji\'de Penetrasyon Testi stajı yaptım; web uygulaması ve ağ sızma testi süreçlerinde ekibe destek vererek keşif, zafiyet doğrulama ve raporlama aşamalarında pratik deneyim kazandım. Daha önce SOC tarafında SIEM yönetimi (Wazuh, Splunk, QRadar), IDS entegrasyonu ve log analizi üzerine çalışmış olmam, saldırı senaryolarını savunma tarafının gözünden de değerlendirebilmemi sağlıyor. Red Team alanında uzmanlaşmayı hedefliyorum. Detaylara önem veren, ekip çalışmasına uyumlu ve sorumluluk almaktan çekinmeyen bir yapıya sahibim.',
+      intro: 'İskenderun Teknik Üniversitesi Bilgisayar Mühendisliği mezunuyum. Nesil Teknoloji\'de Sızma Testi Uzmanı olarak çalışıyorum; web uygulaması ve ağ sızma testi süreçlerinde keşif, zafiyet doğrulama ve raporlama aşamalarında aktif olarak görev alıyorum. Daha önce SOC tarafında SIEM yönetimi (Wazuh, Splunk, QRadar), IDS entegrasyonu ve log analizi üzerine çalışmış olmam, saldırı senaryolarını savunma tarafının gözünden de değerlendirebilmemi sağlıyor. Red Team alanında uzmanlaşmayı hedefliyorum. Detaylara önem veren, ekip çalışmasına uyumlu ve sorumluluk almaktan çekinmeyen bir yapıya sahibim.',
       contactLabels: {
         location: '📍 Konum:',
         email: '📧 E-posta:',
@@ -48,13 +48,13 @@ export const TRANSLATIONS = {
       items: [
         {
           company: 'Nesil Teknoloji | Ankara',
-          role: 'Penetrasyon Testi Stajyeri',
-          date: '2026',
+          role: 'Sızma Testi Uzmanı',
+          date: '2026 - Günümüz',
           bullets: [
-            'Web uygulamalarına yönelik OWASP Top 10 odaklı sızma testlerinde ekiple birlikte görev aldım.',
-            'Ağ sızma testlerinin keşif ve zafiyet doğrulama aşamalarında çalıştım (Nmap, Burp Suite, Metasploit, Nessus).',
-            'Bulguların CVSS ile puanlanması ve düzeltme önerileri içeren test raporlarının hazırlanmasına katkı sağladım.',
-            'Düzeltme sonrası doğrulama (retest) çalışmalarında yer aldım.'
+            'Web uygulamalarına yönelik OWASP Top 10 odaklı sızma testleri gerçekleştiriyorum.',
+            'Ağ sızma testlerinin keşif ve zafiyet doğrulama aşamalarında çalışıyorum (Nmap, Burp Suite, Metasploit, Nessus).',
+            'Bulguların CVSS ile puanlanması ve düzeltme önerileri içeren teknik test raporları hazırlıyorum.',
+            'Düzeltme sonrası doğrulama (retest) çalışmalarını yürütüyorum.'
           ]
         },
         {
@@ -228,7 +228,7 @@ export const TRANSLATIONS = {
       title: 'Computer Engineer | Cybersecurity & Red Team',
       cvBtn: 'CV (PDF)',
       cvUrl: '/documents/egemen_der_cv_en.pdf',
-      intro: 'I am a Computer Engineering graduate from Iskenderun Technical University. Most recently, I completed a Penetration Testing internship at Nesil Teknoloji, where I supported the team in web application and network penetration testing engagements and gained hands-on experience in reconnaissance, vulnerability validation and reporting. My previous SOC experience with SIEM management (Wazuh, Splunk, QRadar), IDS integration and log analysis allows me to evaluate attack scenarios from the defender\'s perspective as well. I aim to specialize in Red Teaming. I am detail-oriented, collaborative and not afraid to take ownership of my work.',
+      intro: 'I am a Computer Engineering graduate from Iskenderun Technical University. I currently work as a Penetration Testing Specialist at Nesil Teknoloji, actively involved in reconnaissance, vulnerability validation and reporting across web application and network penetration testing engagements. My previous SOC experience with SIEM management (Wazuh, Splunk, QRadar), IDS integration and log analysis allows me to evaluate attack scenarios from the defender\'s perspective as well. I aim to specialize in Red Teaming. I am detail-oriented, collaborative and not afraid to take ownership of my work.',
       contactLabels: {
         location: '📍 Location:',
         email: '📧 Email:',
@@ -260,13 +260,13 @@ export const TRANSLATIONS = {
       items: [
         {
           company: 'Nesil Teknoloji | Ankara',
-          role: 'Penetration Testing Intern',
-          date: '2026',
+          role: 'Penetration Testing Specialist',
+          date: '2026 - Present',
           bullets: [
-            'Took part in OWASP Top 10 focused web application penetration tests as part of the team.',
-            'Worked on the reconnaissance and vulnerability validation phases of network penetration tests (Nmap, Burp Suite, Metasploit, Nessus).',
-            'Contributed to CVSS-based scoring of findings and to test reports including remediation recommendations.',
-            'Participated in post-remediation verification (retest) activities.'
+            'Conduct OWASP Top 10 focused web application penetration tests.',
+            'Perform reconnaissance and vulnerability validation phases of network penetration tests (Nmap, Burp Suite, Metasploit, Nessus).',
+            'Prepare technical test reports including CVSS-based scoring of findings and remediation recommendations.',
+            'Carry out post-remediation verification (retest) activities.'
           ]
         },
         {
